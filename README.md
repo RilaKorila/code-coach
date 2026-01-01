@@ -2,6 +2,19 @@
 
 This is the README for your extension "code-coach". After writing up a brief description, we recommend including the following sections.
 
+## Backend API (local)
+
+This repository also contains a minimal backend API under `backend/`.
+
+### Run
+
+- Build + start:
+  - `npm run backend:serve`
+- Dev (watch):
+  - `npm run backend:dev`
+- Port:
+  - default `8080`
+
 ## Features
 
 Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
